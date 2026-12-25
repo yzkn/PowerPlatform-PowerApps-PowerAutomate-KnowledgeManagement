@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{45983e0b-ef42-4cf8-b27e-537d363d47a4}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ya_publicationstatusname" select="1" icon="1" preview="1">
+        <row name="result" id="ya_publicationstatusid">
+          <cell name="ya_publicationstatusname" width="300" />
+          <cell name="ya_publicstage" width="125" />
+          <cell name="ya_displayorder" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ya_publicationstatus">
+          <attribute name="ya_publicationstatusid" />
+          <attribute name="ya_publicationstatusname" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="ya_displayorder" />
+          <attribute name="ya_publicstage" />
+          <order attribute="ya_displayorder" descending="false" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="アクティブな公開ステータス" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

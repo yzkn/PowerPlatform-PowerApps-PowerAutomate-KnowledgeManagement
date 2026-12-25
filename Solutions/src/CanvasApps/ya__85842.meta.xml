@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CanvasApp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>ya__85842</Name>
+  <AppVersion>2023-09-15T07:59:33Z</AppVersion>
+  <Status>Ready</Status>
+  <CreatedByClientVersion>3.23091.14.0</CreatedByClientVersion>
+  <MinClientVersion>3.23091.14.0</MinClientVersion>
+  <Tags>{"primaryDeviceWidth":"1366","primaryDeviceHeight":"768","supportsPortrait":"true","supportsLandscape":"true","primaryFormFactor":"Tablet","showStatusBar":"false","publisherVersion":"3.23091.14","minimumRequiredApiVersion":"2.2.0","hasComponent":"false","hasUnlockedComponent":"false","isUnifiedRootApp":"false","sienaVersion":"20230915T071525Z-3.23091.14.0"}</Tags>
+  <IsCdsUpgraded>0</IsCdsUpgraded>
+  <GalleryItemId xsi:nil="true"></GalleryItemId>
+  <BackgroundColor>RGBA(0,176,240,1)</BackgroundColor>
+  <DisplayName>ナレッジ登録</DisplayName>
+  <Description xsi:nil="true"></Description>
+  <CommitMessage xsi:nil="true"></CommitMessage>
+  <Publisher xsi:nil="true"></Publisher>
+  <AuthorizationReferences>[]</AuthorizationReferences>
+  <ConnectionReferences>{}</ConnectionReferences>
+  <DatabaseReferences>{"default.cds":{"databaseDetails":{"referenceType":"Environmental","environmentName":"default.cds","overrideValues":{"status":"NotSpecified"}},"dataSources":{"ナレッジ":{"entitySetName":"ya_knowledges","logicalName":"ya_knowledge"},"ユーザー ":{"entitySetName":"systemusers","logicalName":"systemuser"},"連絡手段":{"entitySetName":"ya_contactmeanses","logicalName":"ya_contactmeans"},"公開ステータス":{"entitySetName":"ya_publicationstatuses","logicalName":"ya_publicationstatus"},"製品":{"entitySetName":"ya_products","logicalName":"ya_product"},"カテゴリ":{"entitySetName":"ya_categories","logicalName":"ya_category"},"ナレッジの評価":{"entitySetName":"ya_knowledgefeedbacks","logicalName":"ya_knowledgefeedback"},"添付ファイル":{"entitySetName":"ya_attachments","logicalName":"ya_attachment"},"FileAttachments":{"entitySetName":"fileattachments","logicalName":"fileattachment"},"キャンバス アプリ":{"entitySetName":"canvasapps","logicalName":"canvasapp"}}}}</DatabaseReferences>
+  <AppComponents>[]</AppComponents>
+  <AppComponentDependencies>[]</AppComponentDependencies>
+  <CanConsumeAppPass>1</CanConsumeAppPass>
+  <CanvasAppType>2</CanvasAppType>
+  <BypassConsent>0</BypassConsent>
+  <AdminControlBypassConsent>0</AdminControlBypassConsent>
+  <EmbeddedApp xsi:nil="true"></EmbeddedApp>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <CdsDependencies>{"cdsdependencies":[{"logicalname":"ya_knowledge","componenttype":1},{"logicalname":"systemuser","componenttype":1},{"logicalname":"ya_contactmeans","componenttype":1},{"logicalname":"ya_publicationstatus","componenttype":1},{"logicalname":"ya_product","componenttype":1},{"logicalname":"ya_category","componenttype":1},{"logicalname":"ya_knowledgefeedback","componenttype":1},{"logicalname":"ya_attachment","componenttype":1},{"logicalname":"fileattachment","componenttype":1},{"logicalname":"canvasapp","componenttype":1}]}</CdsDependencies>
+  <IsCustomizable>1</IsCustomizable>
+  <BackgroundImageUri>/CanvasApps/ya__85842_BackgroundImageUri</BackgroundImageUri>
+  <DocumentUri>/CanvasApps/ya__85842_DocumentUri.msapp</DocumentUri>
+</CanvasApp>
