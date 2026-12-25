@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{b3b10e59-41db-54ac-bc04-bdc23285b697}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{57507857-4c3a-5e4b-a523-a073e61b76ac}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{6bddf660-faad-5bee-8a72-8a33e10c37af}" name="General"><labels><label description="全般" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{0c206913-8268-5bef-b338-d0a8fdb07147}"><labels><label description="評価番号" languagecode="1041" /></labels><control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" disabled="true" /></cell></row>
+<row><cell id="{8c936481-463f-5094-8ebf-886c11e2a667}"><labels><label description="ナレッジ" languagecode="1041" /></labels><control id="ya_knowledge" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_knowledge" /></cell></row>
+<row><cell id="{0dda1664-7387-5fa0-ad13-069ee6590898}"><labels><label description="評価" languagecode="1041" /></labels><control id="ya_rating" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_rating" /></cell></row>
+<row><cell id="{8b6896b0-b264-531c-856a-999863ff2878}"><labels><label description="コメント" languagecode="1041" /></labels><control id="ya_comment" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="ya_comment" /></cell></row>
+<row><cell id="{9fd774dc-b356-5d6b-977a-2d025a3a12a2}"><labels><label description="評価した人" languagecode="1041" /></labels><control id="createdby" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="createdby" disabled="true" /></cell></row>
+<row><cell id="{54914bdc-96a3-51f4-b7b5-4cb9a1ed8621}"><labels><label description="評価した日時" languagecode="1041" /></labels><control id="createdon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="createdon" disabled="true" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>

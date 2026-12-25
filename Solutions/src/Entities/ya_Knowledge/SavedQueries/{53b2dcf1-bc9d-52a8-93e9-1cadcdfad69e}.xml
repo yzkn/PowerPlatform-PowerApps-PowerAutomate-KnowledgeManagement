@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{53b2dcf1-bc9d-52a8-93e9-1cadcdfad69e}</savedqueryid>
+    <layoutxml><grid name="resultset" jump="ya_id" select="1" icon="1" preview="1"><row name="result" id="ya_knowledgeid">
+      <cell name="ya_id" width="170" /><cell name="ya_subject" width="300" /><cell name="ya_publicationstatus" width="130" /><cell name="ya_reviewon" width="110" /><cell name="modifiedon" width="140" />
+    </row></grid></layoutxml>
+    <querytype>0</querytype>
+    <fetchxml><fetch version="1.0" mapping="logical" distinct="true"><entity name="ya_knowledge">
+      <attribute name="ya_knowledgeid" /><attribute name="ya_id" /><attribute name="ya_subject" /><attribute name="ya_publicationstatus" /><attribute name="ya_reviewon" /><attribute name="modifiedon" />
+      <filter type="and"><condition attribute="statecode" operator="eq" value="0" /></filter>
+      <order attribute="modifiedon" descending="true" /><link-entity name="ya_knowledgefeedback" from="ya_knowledge" to="ya_knowledgeid" link-type="inner" alias="fb"><filter><condition attribute="ya_rating" operator="eq" value="100000001" /><condition attribute="statecode" operator="eq" value="0" /></filter></link-entity>
+    </entity></fetch></fetchxml>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <LocalizedNames><LocalizedName description="役に立たなかった評価があるナレッジ" languagecode="1041" /></LocalizedNames>
+  </savedquery>
+</savedqueries>

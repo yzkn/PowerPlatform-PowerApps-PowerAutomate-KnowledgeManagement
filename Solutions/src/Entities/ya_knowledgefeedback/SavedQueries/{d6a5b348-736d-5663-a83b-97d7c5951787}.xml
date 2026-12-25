@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{d6a5b348-736d-5663-a83b-97d7c5951787}</savedqueryid>
+    <layoutxml><grid name="resultset" jump="ya_name" select="1" icon="1" preview="1"><row name="result" id="ya_knowledgefeedbackid">
+      <cell name="ya_knowledge" width="250" /><cell name="ya_rating" width="140" /><cell name="ya_comment" width="300" /><cell name="createdby" width="140" /><cell name="createdon" width="140" /><cell name="ya_name" width="110" />
+    </row></grid></layoutxml>
+    <querytype>0</querytype>
+    <fetchxml><fetch version="1.0" mapping="logical"><entity name="ya_knowledgefeedback">
+      <attribute name="ya_knowledgefeedbackid" /><attribute name="ya_knowledge" /><attribute name="ya_rating" /><attribute name="ya_comment" /><attribute name="createdby" /><attribute name="createdon" /><attribute name="ya_name" />
+      <filter type="and"><condition attribute="statecode" operator="eq" value="0" /><condition attribute="ya_rating" operator="eq" value="100000001" /></filter>
+      <order attribute="createdon" descending="true" />
+    </entity></fetch></fetchxml>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <LocalizedNames><LocalizedName description="役に立たなかった評価" languagecode="1041" /></LocalizedNames>
+  </savedquery>
+</savedqueries>

@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{83db4839-7e46-4532-8ccb-4e616dafa6d2}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ya_productname" select="1" icon="1" preview="1">
+        <row name="result" id="ya_productid">
+          <cell name="ya_productname" width="300" />
+          <cell name="ya_displayorder" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ya_product">
+          <attribute name="ya_productid" />
+          <attribute name="ya_productname" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="ya_displayorder" />
+          <order attribute="ya_displayorder" descending="false" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="アクティブな製品" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>
